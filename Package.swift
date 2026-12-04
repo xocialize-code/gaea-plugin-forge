@@ -27,7 +27,7 @@ let package = Package(
         // The model packages, at ForgeCore's floors; SwiftPM resolves one version of each for the worker and ForgeCore.
         .package(url: "https://github.com/xocialize/mlx-lama-swift.git", from: "0.4.0"),
         .package(url: "https://github.com/xocialize/mlx-nerve-swift.git", from: "0.2.2"),
-        .package(url: "https://github.com/xocialize/mlx-birefnet-swift.git", from: "0.4.0"),
+        .package(url: "https://github.com/xocialize/mlx-birefnet-swift.git", from: "0.4.3"),
         .package(url: "https://github.com/xocialize/mlx-edgetam-swift.git", from: "0.6.0"),
         .package(url: "https://github.com/xocialize/mlx-nafnet-swift.git", from: "0.6.1"),
         .package(url: "https://github.com/xocialize/mlx-realplksr-swift.git", from: "0.2.2"),

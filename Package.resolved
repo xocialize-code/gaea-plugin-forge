@@ -1,5 +1,5 @@
 {
-  "originHash" : "1dade4a76c4e5f8f43730f6ba020861a2cdceb4ec442ab4b2c4d4674d5b74492",
+  "originHash" : "9149314c30b540f75ef5aa3d160012ea4940c3c580eee2f233bb43b16fe99258",
   "pins" : [
     {
       "identity" : "anime4k-metal",
@@ -159,8 +159,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/xocialize/mlx-birefnet-swift.git",
       "state" : {
-        "revision" : "1198aabe5f56d5fea776215483390ebb60c08cbd",
-        "version" : "0.4.0"
+        "revision" : "d63752d3017c074973502fe6a9adf0b507ec56a4",
+        "version" : "0.4.3"
       }
     },
     {
